@@ -1,3 +1,3 @@
 2D Top-Down Map
-![2D Top-Down Map](https://drive.google.com/open?id=1tWxUE05H6jqhYnqRIN9plit6RKB6RnYh)
+![2D Top-Down Map](https://github.com/wms910/QuakeLevelDesign/blob/master/2D-Top-Down-Map.png?raw=true)
 
