@@ -1,6 +1,7 @@
 Welcome to the QuakeLevelDesign wiki!
 
 Links:
+
 [Home](https://github.com/wms910/QuakeLevelDesign/wiki)
 
 [2D Top Down Map](https://github.com/wms910/QuakeLevelDesign/wiki/2D-Top-Down-Map)
