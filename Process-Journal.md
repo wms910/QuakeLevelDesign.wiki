@@ -1,7 +1,10 @@
 # Process Journal
 
-## 02/27/2020
+## 02/27/2020 - Project Start
 I start doing this project. I plan to work on this over the weekend.
 
-## 03/04/2020
+## 03/04/2020 - Project Idea
 I was in bio class this afternoon and the class is about water and cells. I start think water can hide things, how about I hide things inside the map. Then I quickly draw out this map with lava and water. The player can hide or die here. I have a basic idea about the map now.
+
+## 03/05/2020 - Grey Box
+The grey box is not hard but takes time to do it. While I do the grey box I edit and changed little, add more things and detail to the game. I start to see how my game will play out now.
