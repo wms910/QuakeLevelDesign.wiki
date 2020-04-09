@@ -8,3 +8,9 @@ I was in bio class this afternoon and the class is about water and cells. I star
 
 ## 03/05/2020 - Grey Box
 The grey box is not hard but takes time to do it. While I do the grey box I edit and changed little, add more things and detail to the game. I start to see how my game will play out now.
+
+## 04/01/2020 - Lighting
+Lighting is hard, I have to go back and forth to check the light. But I spend the whole day to change the light, I used mostly fill light, so the player can see the map all the way, but not really bright.
+
+## 04/09/2020 - Hallway Update
+I changed the Hallway and put three walls each side to make this hallway not stright see though. Also, the player now can have more place to hide in the hallway now.
