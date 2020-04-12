@@ -13,4 +13,7 @@ The grey box is not hard but takes time to do it. While I do the grey box I edit
 Lighting is hard, I have to go back and forth to check the light. But I spend the whole day to change the light, I used mostly fill light, so the player can see the map all the way, but not really bright.
 
 ## 04/09/2020 - Hallway Update
-I changed the Hallway and put three walls each side to make this hallway not stright see though. Also, the player now can have more place to hide in the hallway now.
+I changed the Hallway and put three walls each side to make this hallway not stright see though. Also, the player now can have more places to hide in the hallway now.
+
+## 04/09/2020 - Playtest
+After the playtest I find out there were few problems, one is there really few shotgun ammo and few spaces that have no point of use at all. I will try to improve and fix by add more ammo to the map and add more jumping puzzles to the game. Also, I will make the window lower so player can jump on top of the window.
