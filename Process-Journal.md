@@ -18,6 +18,9 @@ I changed the Hallway and put three walls each side to make this hallway not str
 ## 04/09/2020 - Playtest
 After the playtest I find out there were few problems, one is there really few shotgun ammo and few spaces that have no point of use at all. I will try to improve and fix by add more ammo to the map and add more jumping puzzles to the game. Also, I will make the window lower so the player can jump on top of the window.
 
+## 04/10/2020 - Improve
+I find a lot of problem in the playtest and a lot of ideas, I change the map around and took most of the suggestion and improve on it.
+
 ## 04/15/2020 - Texture
 Spend time find texture it is a pain because most of the texture is not what I want, but I don't have time to build texture my self. But at the same time, I don't want my map to use bad textures so I use different textures and finally get this done.
 
@@ -25,4 +28,4 @@ Spend time find texture it is a pain because most of the texture is not what I w
 It is easy to find a problem and it is hard to fix the bugs. But once you have done to fix bugs you will feel great.
 
 ## 04/15/2020 - map release
-finally doen with this map. I love what I did, but I will keep working and improve on it. 
+finally done with this map. I love what I did, but I will keep working and improve on it. 
