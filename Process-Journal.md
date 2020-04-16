@@ -28,4 +28,4 @@ Spend time find texture it is a pain because most of the texture is not what I w
 It is easy to find a problem and it is hard to fix the bugs. But once you have done to fix bugs you will feel great.
 
 ## 04/15/2020 - map release
-finally done with this map. I love what I did, but I will keep working and improve on it. 
+Finally done with this map. I love what I did, but I will keep working and improve on it. 
